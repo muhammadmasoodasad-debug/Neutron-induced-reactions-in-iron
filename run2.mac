@@ -1,0 +1,22 @@
+# Macro file for B4 neutron simulation
+# CHANGES FROM ORIGINAL:
+#   - Particle set to neutron, energy 100 MeV (set in PrimaryGeneratorAction.cc)
+#   - Default kinematics comment updated
+#   - Output file will be B4neutron.root
+#
+# Run in batch:  exampleB4a -m run2.mac
+#
+#/run/numberOfThreads 4
+#/control/cout/ignoreThreadsExcept 0
+#
+# Reduce verbosity for EM and hadronic physics (optional)
+#/process/em/verbose 0
+#/process/had/verbose 0
+#
+/run/initialize
+#
+# Default kinematics (set in PrimaryGeneratorAction.cc):
+#   neutron, 100 MeV, direction (0,0,1)
+#
+/run/printProgress 1000
+/run/beamOn 10000

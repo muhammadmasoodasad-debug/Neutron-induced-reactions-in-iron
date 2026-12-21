@@ -1,0 +1,12 @@
+# Macro file for example B4e test (neutron simulation)
+
+/run/initialize
+
+# Neutron 100 MeV (default set in PrimaryGeneratorAction.cc)
+/run/beamOn 1
+#
+# List the existing physics processes
+/process/list
+#
+# Run with default neutron beam
+/run/beamOn 1
